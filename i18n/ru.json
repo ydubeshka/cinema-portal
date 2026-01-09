@@ -1,0 +1,7 @@
+{
+  "welcome": "Добро пожаловать в Cinema Portal",
+  "movies": {
+    "title": "Фильмы",
+    "release_year": "Год выпуска"
+  }
+}

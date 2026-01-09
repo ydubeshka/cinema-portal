@@ -1,0 +1,7 @@
+{
+  "welcome": "Welcome to Cinema Portal",
+  "movies": {
+    "title": "Movies",
+    "release_year": "Release Year"
+  }
+}
