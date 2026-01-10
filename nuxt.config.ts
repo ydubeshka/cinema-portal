@@ -2,14 +2,24 @@
 export default defineNuxtConfig({
   modules: ['@nuxt/eslint', '@nuxt/ui', '@pinia/nuxt', '@nuxtjs/i18n'],
 
-  css: ['~/assets/css/main.css'],
-
-  // Сдвигаем compatibilityDate выше, так как он обычно идет в начале/середине
-  compatibilityDate: '2025-01-15',
-
   devtools: {
     enabled: true,
   },
+
+  css: ['~/assets/css/main.css'],
+  runtimeConfig: {
+    pagination: {
+      defaultLimit: 20,
+      maxLimit: 100,
+    },
+  },
+
+  routeRules: {
+    '/': { prerender: true },
+  },
+
+  // Сдвигаем compatibilityDate выше, так как он обычно идет в начале/середине
+  compatibilityDate: '2025-01-15',
 
   eslint: {
     config: {
@@ -28,9 +38,5 @@ export default defineNuxtConfig({
     langDir: '../i18n',
     defaultLocale: 'ru',
     strategy: 'prefix_except_default',
-  },
-
-  routeRules: {
-    '/': { prerender: true },
   },
 });
